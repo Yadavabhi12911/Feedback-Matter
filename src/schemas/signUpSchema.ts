@@ -4,7 +4,7 @@ import {z} from 'zod'
 export const userNameValidation = z
 .string()
 .min(3, "userName must contains 3 characters")
-.min(20)
+.max(20)
 
 
 export const signUpSchema  = z.object({
